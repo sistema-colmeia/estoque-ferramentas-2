@@ -1,0 +1,20 @@
+Metadata-Version: 2.5
+Name: nvidia-nvjitlink
+Version: 13.5.79
+Summary: Nvidia JIT LTO Library
+Author-email: NVIDIA Kitmaker Team <compute_installer@nvidia.com>
+License-Expression: LicenseRef-NVIDIA-Proprietary
+License-File: LICENSE
+Keywords: compiler,cuda,deep learning,jit,link-time optimization,machine learning,native libraries,nvidia,nvjitlink,runtime
+Classifier: Development Status :: 5 - Production/Stable
+Classifier: Environment :: GPU :: NVIDIA CUDA
+Classifier: Intended Audience :: Developers
+Classifier: Intended Audience :: Education
+Classifier: Intended Audience :: Science/Research
+Classifier: Operating System :: POSIX :: Linux
+Classifier: Topic :: Scientific/Engineering
+Classifier: Topic :: Scientific/Engineering :: Artificial Intelligence
+Classifier: Topic :: Scientific/Engineering :: Mathematics
+Classifier: Topic :: Software Development
+Classifier: Topic :: Software Development :: Compilers
+Classifier: Topic :: Software Development :: Libraries
